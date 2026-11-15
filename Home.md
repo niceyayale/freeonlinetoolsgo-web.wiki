@@ -16,7 +16,9 @@ Free online tools for images, PDF, JSON, Base64, hashing and QR codes - all in t
 
 ## Guides & References
 
-*Coming soon.*
+- **[FreeOnlineToolsGo - Free Online Tools FAQ](FAQ)** — This FAQ provides concise answers to common questions about the free online utilities available on FreeOnlineT
+- **[FreeOnlineToolsGo - Free Online Tools — Glossary](Glossary)** — This glossary defines standard terminology referenced across the FreeOnlineToolsGo user documentation and tool
+- **[FreeOnlineToolsGo - Free Online Tools — Tools & Use Cases](Tools)** — FreeOnlineToolsGo is a collection of browser-based utilities for common technical tasks. The tools cover image
 
 ## Technical Articles
 
