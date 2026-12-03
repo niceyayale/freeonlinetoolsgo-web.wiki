@@ -4,7 +4,7 @@
 
 ## About
 
-Free online tools for images, PDF, JSON, Base64, hashing and QR codes - all in the browser
+Free online tools for developers - Image, PDF, JSON, Base64, hash, QR and more
 
 ## Features
 

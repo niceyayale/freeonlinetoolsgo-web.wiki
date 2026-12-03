@@ -56,7 +56,7 @@ Most reputable web utilities allow commercial usage of their free tier, as long 
 
 ## About FreeOnlineToolsGo - Free Online Tools
 
-Free online tools for images, PDF, JSON, Base64, hashing and QR codes - all in the browser
+Free online tools for developers - Image, PDF, JSON, Base64, hash, QR and more
 
 ## Links
 
